@@ -1,17 +1,25 @@
 Certified Network Defense (CND) Outline
+
 Module 01: Computer Network and Defense Fundamentals
+
  Network Fundamentals
-• Computer Network
-• Types of Network
-• Major Network Topologies
+
+* Computer Network
+
+* Types of Network
+
+* Major Network Topologies
+
  Network Components
-• Network Interface Card (NIC)
-• Repeater
-• Hub
-• Switches
-• Router
-• Bridges
-• Gateways
+
+* Network Interface Card (NIC)
+* Repeater
+* Hub
+* Switches
+* Router
+* Bridges
+* Gateways
+
  TCP/IP Networking Basics
 • Standard Network Models: OSI Model
 • Standard Network Models: TCP/IP Model
