@@ -5,9 +5,7 @@ Module 01: Computer Network and Defense Fundamentals
  Network Fundamentals
 
 * Computer Network
-
 * Types of Network
-
 * Major Network Topologies
 
  Network Components
@@ -21,148 +19,158 @@ Module 01: Computer Network and Defense Fundamentals
 * Gateways
 
  TCP/IP Networking Basics
-• Standard Network Models: OSI Model
-• Standard Network Models: TCP/IP Model
-• Comparing OSI and TCP/IP
- TCP/IP Protocol Stack
-• Domain Name System (DNS)
-• DNS Packet Format
-• Transmission Control Protocol (TCP)
-o TCP Header Format
-o TCP Services
-o TCP Operation
-o Three-way handshake
-• User Datagram Protocol (UDP)
-o UDP Operation
-• IP Header
-o IP Header: Protocol Field
-o What is Internet Protocol v6 (IPv6)?
-o IPv6 Header
-• Internet Control Message Protocol (ICMP)
-o Format of an ICMP Message
-• Address Resolution Protocol (ARP)
-o ARP Packet Format EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 1 Certified Network Defender Copyright © by
-• Ethernet
-• Fiber Distributed Data Interface (FDDI)
-• Token Ring
- IP Addressing
-• Classful IP Addressing
-• Address Classes
-• Reserved IP Address
-• Subnet Masking
-o Subnetting
-o Supernetting
-• IPv6 Addressing
-o Difference between IPv4 and IPv6
-o IPv4 compatible IPv6 Address
+
+* Standard Network Models: OSI Model
+* Standard Network Models: TCP/IP Model
+* Comparing OSI and TCP/IP
+ 
+TCP/IP Protocol Stack
+
+* Domain Name System (DNS)
+* DNS Packet Format
+* Transmission Control Protocol (TCP)
+* TCP Header Format
+* TCP Services
+* TCP Operation
+* Three-way handshake
+* User Datagram Protocol (UDP)
+* UDP Operation
+* IP Header
+* IP Header: Protocol Field
+* What is Internet Protocol v6 (IPv6)?
+* IPv6 Header
+* Internet Control Message Protocol (ICMP)
+* Format of an ICMP Message
+* Address Resolution Protocol (ARP)
+* ARP Packet Format 
+* Ethernet
+* Fiber Distributed Data Interface (FDDI)
+* Token Ring
+ 
+IP Addressing
+
+* Classful IP Addressing
+* Address Classes
+* Reserved IP Address
+* Subnet Masking
+* Subnetting
+* Supernetting
+* IPv6 Addressing
+* Difference between IPv4 and IPv6
+* IPv4 compatible IPv6 Address
+
  Computer Network Defense (CND)
-• Computer Fundamental Attributes
-• What CND is NOT
-• CND Layers
-o CND Layer 1: Technologies
-o CND Layer 2: Operations
-o CND Layer 3: People
-• Blue Teaming
-• Network Defense-In-Depth
-• Typical Secure Network Design
+
+* Computer Fundamental Attributes
+* What CND is NOT
+* CND Layers
+* CND Layer 1: Technologies
+* CND Layer 2: Operations
+* CND Layer 3: People
+* Blue Teaming
+* Network Defense-In-Depth
+* Typical Secure Network Design
  CND Triad
  CND Process
  CND Actions
  CND Approaches
+
 Module 02: Network Security Threats, Vulnerabilities, and Attacks
+
  Essential Terminologies
 • Threats
 • Vulnerabilities
 • Attacks
- Network Security Concerns
+ 
+Network Security Concerns
 • Why Network Security Concern Arises?
 • Fundamental Network Security Threats
 • Types of Network Security Threats EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 2 Certified Network Defender Copyright © by
 • Where they arises from?
 • How does network security breach affects business continuity?
- Network Security Vulnerabilities
+ 
+Network Security Vulnerabilities
 • Types of Network Security Vulnerabilities
 • Technological Vulnerabilities
 • Configuration Vulnerabilities
 • Security policy Vulnerabilities
 • Types of Network Security Attacks
- Network Reconnaissance Attacks
-• Reconnaissance Attacks
-o Reconnaissance Attacks: ICMP Scanning
-o Reconnaissance Attacks: Ping Sweep
-o Reconnaissance Attacks: DNS Footprinting
-o Reconnaissance Attacks: Network Range Discovery
-o Reconnaissance Attacks: Network Topology Identification
-o Reconnaissance Attacks: Network Information Extraction using Nmap Scan
-o Reconnaissance Attacks: Port Scanning
-o Reconnaissance Attacks : Network Sniffing
-o How an Attacker Hacks the Network Using Sniffers
-o Reconnaissance Attacks : Social Engineering Attacks
- Network Access Attacks
-• Password Attacks
-• Password Attack Techniques
-o Dictionary Attack
-o Brute Forcing Attacks
-o Hybrid Attack
-o Birthday Attack
-o Rainbow Table Attack
-• Man-in-the-Middle Attack
-• Replay Attack
-• Smurf Attack
-• Spam and Spim
-• Xmas Attack
-• Pharming
-• Privilege Escalation
-• DNS Poisoning EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 3 Certified Network Defender Copyright © by
-• DNS Cache Poisoning
-• ARP Poisoning
-• DHCP Attacks: DHCP Starvation Attacks
-o DHCP Attacks: DHCP Spoofing Attack
-• Switch Port Stealing
-• Spoofing Attacks
-o MAC Spoofing/Duplicating
- Denial of Service (DoS) Attacks
- Distributed Denial-of-Service Attack (DDoS)
- Malware Attacks
+ 
+Network Reconnaissance Attacks
+* Reconnaissance Attacks
+* Reconnaissance Attacks: ICMP Scanning
+* Reconnaissance Attacks: Ping Sweep
+* Reconnaissance Attacks: DNS Footprinting
+* Reconnaissance Attacks: Network Range Discovery
+* Reconnaissance Attacks: Network Topology Identification
+* Reconnaissance Attacks: Network Information Extraction using Nmap Scan
+* Reconnaissance Attacks: Port Scanning
+* Reconnaissance Attacks : Network Sniffing
+* How an Attacker Hacks the Network Using Sniffers
+* Reconnaissance Attacks : Social Engineering Attacks
+ 
+Network Access Attacks
+* Password Attacks
+* Password Attack Techniques
+* Dictionary Attack
+* Brute Forcing Attacks
+* Hybrid Attack
+* Birthday Attack
+* Rainbow Table Attack
+* Man-in-the-Middle Attack
+* Replay Attack
+* Smurf Attack
+* Spam and Spim
+* Xmas Attack
+* Pharming
+* Privilege Escalation
+* DNS Poisoning EC-Council
+* DNS Cache Poisoning
+* ARP Poisoning
+* DHCP Attacks: DHCP Starvation Attacks
+* DHCP Attacks: DHCP Spoofing Attack
+* Switch Port Stealing
+* Spoofing Attacks
+* MAC Spoofing/Duplicating
+ 
+Denial of Service (DoS) Attacks
+
+Distributed Denial-of-Service Attack (DDoS)
+
+Malware Attacks
 • Malware
 o Types of Malware: Trojan
 o Types of Malware: Virus and Armored Virus
 • Malware Attacks
-o Adware
-o Spyware
-o Rootkits
-o Backdoors
-o Logic Bomb
-o Botnets
-o Ransomware
-o Polymorphic malware
+* Adware
+* Spyware
+* Rootkits
+* Backdoors
+* Logic Bomb
+* Botnets
+* Ransomware
+* Polymorphic malware
+
 Module 03: Network Security Controls, Protocols, and Devices
- Fundamental Elements of Network Security
-• Network Security Controls
-• Network Security Protocols
-• Network Security Perimeter Appliances
- Network Security Controls
-• Access Control
-o Access Control Terminology
-o Access Control Principles
-o Access Control System: Administrative Access Control
-o Access Control System: Physical Access Controls
-o Access Control System: Technical Access Controls
-• Types of Access Control
-o Discretionary Access Control (DAC) EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 4 Certified Network Defender Copyright © by
-o Mandatory Access Control (MAC)
-o Role-based Access
-• Network Access Control (NAC)
-• NAC Solutions
- User Identification, Authentication, Authorization and Accounting
+* Fundamental Elements of Network Security
+* Network Security Controls
+* Network Security Protocols
+* Network Security Perimeter Appliances
+* Network Security Controls
+* Access Control
+* Access Control Terminology
+* Access Control Principles
+* Access Control System: Administrative Access Control
+* Access Control System: Physical Access Controls
+* Access Control System: Technical Access Controls
+* Types of Access Control
+* Discretionary Access Control (DAC) EC-Council
+* Mandatory Access Control (MAC)
+* Role-based Access
+* Network Access Control (NAC)
+* NAC Solutions
+ 
+User Identification, Authentication, Authorization and Accounting
 • Types of Authentication :Password Authentication
 • Types of Authentication: Two-factor Authentication
 • Types of Authentication : Biometrics
@@ -188,14 +196,13 @@ o Asymmetric Encryption
 • Network Security Policy
 • Key Consideration for Network Security Policy
 • Types of Network Security Policies
+
  Network Security Devices
 • Firewalls
 • DMZ
 • Virtual Private Network (VPN)
 • Proxy Server
-o Advantages Of using Proxy Servers EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 5 Certified Network Defender Copyright © by
+o Advantages Of using Proxy Servers 
 o Proxy Tools
 • Honeypot
 o Advantages of using Honeypots
@@ -211,6 +218,7 @@ o Network Protocol Analyzer Tools
 o Advantages of using Internet Content Filters
 o Internet Content Filters
 • Integrated Network Security Hardware
+
  Network Security Protocols
 o Transport Layer
 o Network Layer
@@ -227,13 +235,12 @@ o Difference between PGP and S/MIME
 • Hyper Text Transfer Protocol Secure (HTTPS)
 • Transport Layer Security (TLS)
 • Internet Protocol Security (IPsec)
+
 Module 04: Network Security Policy Design and Implementation
  What is Security Policy?
 • Hierarchy of Security Policy
 • Characteristics of a Good Security Policy
-• Contents of Security Policy EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 6 Certified Network Defender Copyright © by
+• Contents of Security Policy 
 • Typical Policy Content
 • Policy Statements
 • Steps to Create and Implement Security Policies
@@ -244,6 +251,7 @@ Course Outline Page 6 Certified Network Defender Copyright © by
 o Enterprise information security policy(EISP
 o Issue specific security policy(ISSP)
 o System specific security policy (SSSP)
+
  Internet Access Policies
 • Promiscuous Policy
 • Permissive Policy
@@ -271,9 +279,7 @@ o System specific security policy (SSSP)
  Wireless Network Policy
  Incidence Response Plan (IRP)
  User Access Control Policy
- Switch Security Policy EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 7 Certified Network Defender Copyright © by
+ Switch Security Policy 
  Intrusion Detection and Prevention (IDS/IPS) Policy
  Personal Device Usage Policy
  Encryption Policy
@@ -287,8 +293,10 @@ Course Outline Page 7 Certified Network Defender Copyright © by
  Information Security Acts: Sarbanes Oxley Act (SOX)
  Information Security Acts: Gramm-Leach-Bliley Act (GLBA)
  Information Security Acts: The Digital Millennium Copyright Act (DMCA) and Federal Information Security Management Act (FISMA)
+
  Other Information Security Acts and Laws
 • Cyber Law in Different Countries
+
 Module 05: Physical Security
  Physical Security
 • Need for Physical Security
@@ -301,15 +309,15 @@ o Technical Controls
 • Physical Security Controls: Fire Fighting Systems
 • Physical Security Controls: Physical Barriers
 • Physical Security Controls: Security Personnel
+
  Access Control Authentication Techniques
 • Authentication Techniques: Knowledge Factors
 • Authentication Techniques: Ownership Factors
 • Authentication Techniques: Biometric Factors
+
  Physical Security Controls
 • Physical Locks
-• Mechanical locks: EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 8 Certified Network Defender Copyright © by
+• Mechanical locks: 
 • Digital locks:
 • Combination locks:
 • Electronic /Electric /Electromagnetic locks:
@@ -319,15 +327,18 @@ Course Outline Page 8 Certified Network Defender Copyright © by
 • Alarm System
 • Video Surveillance
 • Physical Security Policies and Procedures
+
  Other Physical Security Measures
 • Lighting System
 • Power Supply
+
  Workplace Security
 • Reception Area
 • Server/ Backup Device Security
 • Critical Assets and Removable Devices
 • Securing Network Cables
 • Securing Portable Mobile Devices
+
  Personnel Security: Managing Staff Hiring and Leaving Process
  Laptop Security Tool: EXO5
 • Laptop Tracking Tools
@@ -337,6 +348,7 @@ Course Outline Page 8 Certified Network Defender Copyright © by
 • Hot and Cold Aisles
  Physical Security: Awareness /Training
  Physical Security Checklists
+
 Module 06: Host Security
  Host Security
 • Common Threats Specific to Host Security
@@ -344,11 +356,10 @@ Module 06: Host Security
 • Why Host Security?
 • Before Configuring Host Security: Identify purpose of each Host
 • Host Security Baselining
+
  OS Security
 • Operating System Security Baselining
-• Common OS Security Configurations EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 9 Certified Network Defender Copyright © by
+• Common OS Security Configurations 
 • Windows Security
 o Windows Security Baselining: Example
 o Microsoft Baseline Security Analyzer (MBSA)
@@ -384,6 +395,7 @@ o Creating and Securing a Windows file share
 o EFS Limitations
 o Data encryption Recommendations
 o DATA Encryption Tools
+
  Linux Security
 • Linux Baseline Security Checker: buck-security
 • Password Management EC-Council
