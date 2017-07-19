@@ -1,22 +1,20 @@
-Certified Network Defense (CND) Outline
-
 Module 01: Computer Network and Defense Fundamentals
 
  Network Fundamentals
 
-* Computer Network
+* [Computer Network](https://en.wikipedia.org/wiki/Computer_network)
 * Types of Network
-* Major Network Topologies
+* Major [Network Topologies](https://en.wikipedia.org/wiki/Network_topology)
 
  Network Components
 
-* Network Interface Card (NIC)
-* Repeater
-* Hub
-* Switches
-* Router
-* Bridges
-* Gateways
+* [Network Interface Card (NIC)](https://en.wikipedia.org/wiki/Network_interface_controller)
+* [Repeater](https://en.wikipedia.org/wiki/Repeater)
+* [Hub](https://en.wikipedia.org/wiki/Ethernet_hub)
+* [Switches](https://en.wikipedia.org/wiki/Network_switch)
+* [Router](https://en.wikipedia.org/wiki/Router_(computing))
+* [Bridges](https://en.wikipedia.org/wiki/Bridging_(networking))
+* [Gateways](https://en.wikipedia.org/wiki/Gateway_(telecommunications))
 
  TCP/IP Networking Basics
 
@@ -67,7 +65,7 @@ IP Addressing
 * CND Layer 1: Technologies
 * CND Layer 2: Operations
 * CND Layer 3: People
-* Blue Teaming
+* [Blue Teaming](https://en.wikipedia.org/wiki/Blue_team_(computer_security))
 * Network Defense-In-Depth
 * Typical Secure Network Design
  CND Triad
@@ -97,6 +95,7 @@ Network Security Vulnerabilities
 • Types of Network Security Attacks
  
 Network Reconnaissance Attacks
+
 * Reconnaissance Attacks
 * Reconnaissance Attacks: ICMP Scanning
 * Reconnaissance Attacks: Ping Sweep
@@ -110,21 +109,22 @@ Network Reconnaissance Attacks
 * Reconnaissance Attacks : Social Engineering Attacks
  
 Network Access Attacks
+
 * Password Attacks
 * Password Attack Techniques
 * Dictionary Attack
-* Brute Forcing Attacks
+* [Brute Forcing Attacks](https://en.wikipedia.org/wiki/Brute-force_attack)
 * Hybrid Attack
-* Birthday Attack
-* Rainbow Table Attack
-* Man-in-the-Middle Attack
+* [Birthday Attack](https://en.wikipedia.org/wiki/Birthday_attack)
+* [Rainbow Table](https://en.wikipedia.org/wiki/Rainbow_table) Attack
+* [Man-in-the-Middle Attack](https://en.wikipedia.org/wiki/Meet-in-the-middle_attack)
 * Replay Attack
 * Smurf Attack
 * Spam and Spim
 * Xmas Attack
 * Pharming
 * Privilege Escalation
-* DNS Poisoning EC-Council
+* DNS Poisoning 
 * DNS Cache Poisoning
 * ARP Poisoning
 * DHCP Attacks: DHCP Starvation Attacks
@@ -138,20 +138,21 @@ Denial of Service (DoS) Attacks
 Distributed Denial-of-Service Attack (DDoS)
 
 Malware Attacks
-• Malware
-o Types of Malware: Trojan
-o Types of Malware: Virus and Armored Virus
-• Malware Attacks
+* Malware
+* Types of Malware: Trojan
+* Types of Malware: Virus and Armored Virus
+* Malware Attacks
 * Adware
 * Spyware
 * Rootkits
 * Backdoors
 * Logic Bomb
-* Botnets
+* [Botnets](https://en.wikipedia.org/wiki/Botnet)
 * Ransomware
 * Polymorphic malware
 
 Module 03: Network Security Controls, Protocols, and Devices
+
 * Fundamental Elements of Network Security
 * Network Security Controls
 * Network Security Protocols
@@ -164,18 +165,19 @@ Module 03: Network Security Controls, Protocols, and Devices
 * Access Control System: Physical Access Controls
 * Access Control System: Technical Access Controls
 * Types of Access Control
-* Discretionary Access Control (DAC) EC-Council
+* Discretionary Access Control (DAC) 
 * Mandatory Access Control (MAC)
 * Role-based Access
 * Network Access Control (NAC)
 * NAC Solutions
  
-User Identification, Authentication, Authorization and Accounting
+User Identification, [Authentication](https://en.wikipedia.org/wiki/Authentication), [Authorization](https://en.wikipedia.org/wiki/Authorization) and Accounting
+
 * Types of Authentication :Password Authentication
-* Types of Authentication: Two-factor Authentication
-* Types of Authentication : Biometrics
+* Types of Authentication: [Two-factor Authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
+* Types of Authentication : [Biometrics](https://en.wikipedia.org/wiki/Biometrics)
 * Types of Authentication : Smart Card Authentication
-* Types of Authentication: Single Sign-on (SSO)
+* Types of Authentication: [Single Sign-on (SSO)](https://en.wikipedia.org/wiki/Single_sign-on)
 
  Types of Authorization Systems
 • Centralized Authorization
