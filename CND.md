@@ -171,53 +171,57 @@ Module 03: Network Security Controls, Protocols, and Devices
 * NAC Solutions
  
 User Identification, Authentication, Authorization and Accounting
-• Types of Authentication :Password Authentication
-• Types of Authentication: Two-factor Authentication
-• Types of Authentication : Biometrics
-• Types of Authentication : Smart Card Authentication
-• Types of Authentication: Single Sign-on (SSO)
+* Types of Authentication :Password Authentication
+* Types of Authentication: Two-factor Authentication
+* Types of Authentication : Biometrics
+* Types of Authentication : Smart Card Authentication
+* Types of Authentication: Single Sign-on (SSO)
+
  Types of Authorization Systems
 • Centralized Authorization
 • Implicit Authorization
 • Decentralized Authorization
 • Explicit Authorization
+
  Authorization Principles
 • Least privilege
 • Separation of duties
+
  Cryptography
-• Encryption
-o Symmetric Encryption
-o Asymmetric Encryption
-• Hashing: Data Integrity
-• Digital Signatures
-• Digital Certificates
-• Public Key Infrastructure (PKI)
+* Encryption
+* Symmetric Encryption
+* Asymmetric Encryption
+* Hashing: Data Integrity
+* Digital Signatures
+* Digital Certificates
+* Public Key Infrastructure (PKI)
+
  Security Policy
 • Network Security Policy
 • Key Consideration for Network Security Policy
 • Types of Network Security Policies
 
  Network Security Devices
-• Firewalls
-• DMZ
-• Virtual Private Network (VPN)
-• Proxy Server
-o Advantages Of using Proxy Servers 
-o Proxy Tools
-• Honeypot
-o Advantages of using Honeypots
-o Honeypot Tools
-• Intrusion Detection System (IDS)
-• Intrusion Prevention System (IPS)
-• IDS/IPS Solutions
-• Network Protocol Analyzer
-o How it Works
-o Advantages of using Network Protocol Analyzer
-o Network Protocol Analyzer Tools
-• Internet Content Filter
-o Advantages of using Internet Content Filters
-o Internet Content Filters
-• Integrated Network Security Hardware
+* Firewalls
+* DMZ
+* Virtual Private Network (VPN)
+* Proxy Server
+* Advantages Of using Proxy Servers 
+* Proxy Tools
+* Honeypot
+* Advantages of using Honeypots
+* Honeypot Tools
+* Intrusion Detection System (IDS)
+* Intrusion Prevention System (IPS)
+* IDS/IPS Solutions
+* Network Protocol Analyzer
+* How it Works
+* Advantages of using Network Protocol Analyzer
+* Network Protocol Analyzer Tools
+* Internet Content Filter
+* Advantages of using Internet Content Filters
+* Internet Content Filters
+* Integrated Network Security Hardware
 
  Network Security Protocols
 o Transport Layer
@@ -253,57 +257,59 @@ o Issue specific security policy(ISSP)
 o System specific security policy (SSSP)
 
  Internet Access Policies
-• Promiscuous Policy
-• Permissive Policy
-• Paranoid Policy
-• Prudent Policy
- Acceptable-Use Policy
- User-Account Policy
- Remote-Access Policy
- Information-Protection Policy
- Firewall-Management Policy
- Special-Access Policy
- Network-Connection Policy
- Business-Partner Policy
- Email Security Policy
- Passwords Policy
- Physical Security Policy
- Information System Security Policy
- Bring Your Own Devices (BYOD) Policy
- Software/Application Security Policy
- Data Backup Policy
- Confidential Data Policy
- Data Classification Policy
- Internet Usage Policies
- Server Policy
- Wireless Network Policy
- Incidence Response Plan (IRP)
- User Access Control Policy
- Switch Security Policy 
- Intrusion Detection and Prevention (IDS/IPS) Policy
- Personal Device Usage Policy
- Encryption Policy
- Router Policy
- Security Policy Training and Awareness
+* Promiscuous Policy
+* Permissive Policy
+* Paranoid Policy
+* Prudent Policy
+* Acceptable-Use Policy
+* User-Account Policy
+* Remote-Access Policy
+* Information-Protection Policy
+* Firewall-Management Policy
+* Special-Access Policy
+* Network-Connection Policy
+* Business-Partner Policy
+* Email Security Policy
+* Passwords Policy
+* Physical Security Policy
+* Information System Security Policy
+* Bring Your Own Devices (BYOD) Policy
+* Software/Application Security Policy
+* Data Backup Policy
+* Confidential Data Policy
+* Data Classification Policy
+* Internet Usage Policies
+* Server Policy
+* Wireless Network Policy
+* Incidence Response Plan (IRP)
+* User Access Control Policy
+* Switch Security Policy 
+* Intrusion Detection and Prevention (IDS/IPS) Policy
+* Personal Device Usage Policy
+* Encryption Policy
+* Router Policy
+* Security Policy Training and Awareness
+
  ISO Information Security Standards
-• ISO/IEC 27001:2013: Information technology — Security Techniques — Information security Management Systems — Requirements
-• ISO/IEC 27033:Information technology -- Security techniques -- Network security
- Payment Card Industry Data Security Standard (PCI-DSS)
- Health Insurance Portability and Accountability Act (HIPAA)
- Information Security Acts: Sarbanes Oxley Act (SOX)
- Information Security Acts: Gramm-Leach-Bliley Act (GLBA)
- Information Security Acts: The Digital Millennium Copyright Act (DMCA) and Federal Information Security Management Act (FISMA)
+* ISO/IEC 27001:2013: Information technology — Security Techniques — Information security Management Systems — Requirements
+* ISO/IEC 27033:Information technology -- Security techniques -- Network security
+* Payment Card Industry Data Security Standard (PCI-DSS)
+* Health Insurance Portability and Accountability Act (HIPAA)
+* Information Security Acts: Sarbanes Oxley Act (SOX)
+* Information Security Acts: Gramm-Leach-Bliley Act (GLBA)
+* Information Security Acts: The Digital Millennium Copyright Act (DMCA) and Federal Information Security Management Act (FISMA)
 
  Other Information Security Acts and Laws
 • Cyber Law in Different Countries
 
 Module 05: Physical Security
- Physical Security
-• Need for Physical Security
-• Factors Affecting Physical Security
-• Physical Security Controls
-o Administrative Controls
-o Physical Controls
+
+* Physical Security
+* Need for Physical Security
+* Factors Affecting Physical Security
+* Physical Security Controls
+* Administrative Controls
+* Physical Controls
 o Technical Controls
 • Physical Security Controls: Location and Architecture Considerations
 • Physical Security Controls: Fire Fighting Systems
@@ -397,22 +403,21 @@ o Data encryption Recommendations
 o DATA Encryption Tools
 
  Linux Security
-• Linux Baseline Security Checker: buck-security
-• Password Management EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 10 Certified Network Defender Copyright © by
-• Disabling Unnecessary Services
-• Killing unnecessary processes
-• Linux Patch Management
-• Understanding and checking Linux File Permissions
-o Changing File Permissions
-o Common File Permission Settings
-o Check and Verify Permissions for Sensitive Files and Directories
-• Host-based Firewall Protection with iptables
-• Linux Log review and Audit
-o Common Linux log files
-o System Log Viewer
-o Log Events to Look for
+* Linux Baseline Security Checker: buck-security
+* Password Management 
+* Disabling Unnecessary Services
+* Killing unnecessary processes
+* Linux Patch Management
+* Understanding and checking Linux File Permissions
+* Changing File Permissions
+* Common File Permission Settings
+* Check and Verify Permissions for Sensitive Files and Directories
+* Host-based Firewall Protection with iptables
+* Linux Log review and Audit
+* Common Linux log files
+* System Log Viewer
+* Log Events to Look for
+
  Securing Network Servers
 • Before Hardening Servers
 • Hardening Web Server
@@ -424,22 +429,23 @@ o Log Events to Look for
 o Hardening Switches-Recommendations
 • Logs Review and Audit: Syslog
 • GFI EventsManager: Syslog Server
+
  Application/software Security
 • Application Security
 o Application Security Phases
 o Application Security: Recommendations
+
  Data Security
 • What is Data Loss Prevention (DLP)
 o Best Practices to Prevent Data Loss
 o List of DLP Solution Vendors
 o Data Leak/Loss Prevention Tools
+
  Virtualization Security
 • Virtualization Terminologies
 • Introduction to Virtualization
 • Characteristics of Virtualization
-• Benefits of Virtualization EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 11 Certified Network Defender Copyright © by
+• Benefits of Virtualization 
 • Virtualization Vendors
 • Virtualization Security
 o Virtualization Security Concern
@@ -452,6 +458,7 @@ o Encrypting the Virtual Machines
 o Methods to Secure Virtual Environment
 o Virtualization Security Best Practices for Network Defenders
 o Best Practices for Virtual Environment Security
+
 Module 07: Secure Firewall Configuration and Management
  Firewalls and Concerns
  What Firewalls Does?
@@ -475,14 +482,13 @@ o Multilayer Inspection Firewall
 • Screened subnet
 • Multi-homed firewall
 • Choosing Right Firewall Topology
- Firewall Rule Set & Policies EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 12 Certified Network Defender Copyright © by
+ Firewall Rule Set & Policies 
 • Build an Appropriate Firewall Ruleset
 • Blacklist vs Whitelist
 • Example: Packet Filter Firewall Ruleset
 • Implement Firewall Policy
 • Periodic Review of Firewall Policies
+
  Firewall Implementation
 • Before Firewall Implementation and Deployment
 • Firewall Implementation and Deployment
@@ -492,6 +498,7 @@ Course Outline Page 12 Certified Network Defender Copyright © by
 • Testing Firewall Implementation
 • Deploying Firewall Implementation
 • Managing and Maintaining Firewall Implementation
+
  Firewall Administration
 • Firewall Administration: Deny Unauthorized Public Network Access
 • Firewall Administration: Deny Unauthorized Access Inside the Network
@@ -499,6 +506,7 @@ Course Outline Page 12 Certified Network Defender Copyright © by
  Firewall Logging and Auditing
 • Firewall Logging
 • Firewall Logs
+
  Firewall Anti-evasion Techniques
  Why Firewalls are Bypassed?
  Full Data Traffic Normalization
@@ -508,16 +516,16 @@ Course Outline Page 12 Certified Network Defender Copyright © by
 • Secure Firewall Implementation: Best Practices
 • Secure Firewall Implementation: Recommendations
 • Secure Firewall Implementation: Do’s and Don’ts
+
  Firewall Security Auditing Tools
 • Firewall Analyzer
 • Firewall Tester: Firewalk
 • FTester
 • Wingate
 • Symantec Enterprise Firewall
-• Hardware Based Firewalls EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 13 Certified Network Defender Copyright © by
+• Hardware Based Firewalls 
 • Software Based Firewalls
+
 Module 08: Secure IDS Configuration and Management
  Intrusions and IDPS
 • Intrusions
@@ -546,6 +554,7 @@ o Anomaly and Misuse Detection Systems
 • Structure-based IDS
 • Analysis Timing based IDS
 • Source Data Analysis based IDS
+
  IDS Deployment Strategies
 • Staged IDS Deployment
 • Deploying Network-based IDS
@@ -553,9 +562,7 @@ o Anomaly and Misuse Detection Systems
 • True Positive (Attack - Alert)
 • False Positive (No Attack - Alert)
 • False Negative(Attack - No Alert)
-• True Negative (No Attack - No Alert) EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 14 Certified Network Defender Copyright © by
+• True Negative (No Attack - No Alert) 
 • Dealing with False Positive/Alarm
 o What should be the Acceptable Levels of False Alarms
 • Calculating False Positive/False Negative Rate
@@ -563,6 +570,7 @@ o What should be the Acceptable Levels of False Alarms
 • Excluding False Positive Alerts with Cisco Secure IPS
 • Characteristics of a Good IDS
 • IDS mistakes that should be avoided
+
  IPS
 • IPS Technologies
 • IPS Placement
@@ -592,9 +600,8 @@ o NBA Security Capabilities
 • Security Capability Requirements
 • Performance Requirements
 • Management Requirements
-• Life Cycle Costs EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 15 Certified Network Defender Copyright © by
+• Life Cycle Costs 
+
  IDS Counterparts
 • Complementing IDS
 • Vulnerability Analysis or Assessment Systems
@@ -606,39 +613,44 @@ o Honey Pot and Padded Cell System Tools
 • IDS Evaluation: Snort
 • IDS/IPS Solutions
 • IDS Products and Vendors
+
 Module 09: Secure VPN Configuration and Management
  Understanding Virtual Private Network (VPN)
  How VPN works?
  Why to Establish VPN ?
+
  VPN Components
 • VPN Client
 • Tunnel Terminating Device
 • Network Access Server (NAS)
 • VPN Protocol
+
  VPN Concentrators
 • Functions of VPN Concentrator
  Types of VPN
 • Client-to-site (Remote-access) VPNs
 • Site-to-Site VPNs
 • Establishing Connections with VPN
+
  VPN Categories
 • Hardware VPNs
 o Hardware VPN Products
 • Software VPNs
 o Software VPN Products
+
  Selecting Appropriate VPN
  VPN Core Functions
 • Encapsulation
 • Encryption
 • Authentication
- VPN Technologies EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 16 Certified Network Defender Copyright © by
+ VPN Technologies 
+
  VPN Topologies
 • Hub-and-Spoke VPN Topology
 • Point-to-Point VPN Topology
 • Full Mesh VPN Topology
 • Star Topology
+
  Common VPN Flaws
 • VPN Fingerprinting
 • Insecure Storage of Authentication Credentials by VPN Clients
@@ -648,6 +660,7 @@ Course Outline Page 16 Certified Network Defender Copyright © by
 • Lack of Account Lockout
 • Poor Default Configurations
 • Poor Guidance and Documentation
+
  VPN Security
 • Firewalls
 • VPN Encryption and Security Protocols
@@ -659,6 +672,7 @@ o AAA Server
 • Connection to VPN: SSH and PPP
 • Connection to VPN: Concentrator
 • VPN Security – Radius
+
  Quality Of Service and Performance in VPNs
 • Improving VPN Speed
 • Quality of Service (QOS) in VPNs
@@ -670,9 +684,7 @@ o Secure logoff and credential wiping
 o Timeouts and re-authentication
 o Virus, malicious code and worm activity
 o Audit and Activity awareness
-o Internal Network Security Failings EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 17 Certified Network Defender Copyright © by
+o Internal Network Security Failings 
 • SLAs for VPN
 • IP VPN Service Level Management
 • VPN Service Providers
@@ -680,6 +692,7 @@ Course Outline Page 17 Certified Network Defender Copyright © by
 o Testing VPN File Transfer
 • Best Security Practices for VPN Configuration
 o Recommendations for VPN Connection
+
 Module 10: Wireless Network Defense
  Wireless Terminologies
  Wireless Networks
@@ -694,6 +707,7 @@ Module 10: Wireless Network Defense
 • Multiple Access Points
 • LAN-to-LAN Wireless Network
 • 3G Hotspot
+
  Components of Wireless Network
 • Access Point
 • Wireless Cards (NIC)
@@ -708,9 +722,7 @@ o Directional Antenna
 o Parabolic Grid Antenna
 o Dipole Antenna
 o Omnidirectional Antenna
-o Yagi Antenna EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 18 Certified Network Defender Copyright © by
+o Yagi Antenna 
 o Reflector Antennas
  WEP (Wired Equivalent Privacy) Encryption
  WPA (Wi-Fi Protected Access) Encryption
@@ -737,6 +749,7 @@ o Reflector Antennas
 • Man-in-the-Middle Attack
 • Fragmentation Attack
 • Jamming Signal Attack
+
  Bluetooth Threats
 • Leaking Calendars and Address Books
 • Bugging Devices
@@ -747,9 +760,8 @@ o Reflector Antennas
 • Malicious Code
 • Protocol Vulnerabilities
  Wireless Network Security
-• Creating Inventory of Wireless Devices EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 19 Certified Network Defender Copyright © by
+
+• Creating Inventory of Wireless Devices 
 • Placement of Wireless AP
 o Placement of Wireless Antenna
 • Disable SSID Broadcasting
@@ -765,6 +777,7 @@ o Additional Controls
 o Wireless Scanning:
 o Wired-side Network Scanning
 o SNMP Polling
+
  Wi-Fi Discovery Tools
 • inSSIDer and NetSurveyor
 • Vistumbler and NetStumbler
@@ -772,23 +785,24 @@ o SNMP Polling
  Protecting from Denial-of-Service Attacks: Interference
  Assessing Wireless Network Security
  Wi-Fi Security Auditing Tool: AirMagnet WiFi Analyzer
+
  WPA Security Assessment Tool
 • Elcomsoft Wireless Security Auditor
 • Cain & Abel
  Wi-Fi Vulnerability Scanning Tools
  Deploying Wireless IDS (WIDS) and Wireless IPS (WIPS)
 • Typical Wireless IDS/IPS Deployment
+
  WIPS Tool
 • Adaptive Wireless IPS
 • AirDefense
  Configuring Security on Wireless Routers
  Additional Wireless Network Security Guidelines
+
 Module 11: Network Traffic Monitoring and Analysis
  Network Traffic Monitoring and Analysis(Introduction)
 • Advantages of Network Traffic Monitoring and Analysis
-• Network Monitoring and Analysis: Techniques EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 20 Certified Network Defender Copyright © by
+• Network Monitoring and Analysis: Techniques 
 o Router Based
 o Non-Router based
 • Router Based Monitoring Techniques
@@ -813,21 +827,21 @@ o Content-based Signatures Analysis
 o Context-based Signatures Analysis
 o Atomic Signatures-based Analysis
 o Composite Signatures-based Analysis
+
  Packet Sniffer: Wireshark
 • Understanding Wireshark Components
 • Wireshark Capture and Display Filters
 • Monitoring and Analyzing FTP Traffic
 • Monitoring and Analyzing TELNET Traffic
 • Monitoring and Analyzing HTTP Traffic
+
  Detecting OS Fingerprinting Attempts
 • Detecting Passive OS Fingerprinting Attempts
 • Detecting Active OS Fingerprinting Attempts
 o Detecting ICMP Based OS Fingerprinting
 o Detecting TCP Based OS Fingerprinting
 • Examine Nmap Process for OS Fingerprinting
- Detecting PING Sweep Attempt EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 21 Certified Network Defender Copyright © by
+ Detecting PING Sweep Attempt 
  Detecting ARP Sweep/ ARP Scan Attempt
  Detecting TCP Scan Attempt
 • TCP Half Open/ Stealth Scan Attempt
@@ -847,12 +861,14 @@ Course Outline Page 21 Certified Network Defender Copyright © by
  Bandwidth Monitoring
 • Bandwidth Monitoring - Best Practices
 • Bandwidth Monitoring Tools
+
 Module 12: Network Risk and Vulnerability Management
  What is Risk?
  Risk Levels
 • Extreme/High
 • Medium
 • Low
+
  Risk Matrix
 • Risk Management Benefits
 • Key Roles and Responsibilities in Risk management
@@ -864,9 +880,7 @@ o Quantifying Risks
 • Risk Assessment
 o Risk Analysis
 o Risk Prioritization
-• Risk Treatment EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 22 Certified Network Defender Copyright © by
+• Risk Treatment 
 • Risk Treatment Steps
 • Risk Tracking & Review
  Enterprise Network Risk Management
@@ -879,6 +893,7 @@ Course Outline Page 22 Certified Network Defender Copyright © by
 • Tools for RMIS
 • Enterprise Network Risk Management Policy
 • Best Practices for Effective Implementation of Risk Management
+
  Vulnerability Management
 • Discovery
 • Asset Prioritization
@@ -897,13 +912,12 @@ o Sample Vulnerability Management Reports
 o Remediation Steps
 o Remediation Plan
 • Verification
+
 Module 13: Data Backup and Recovery
  Introduction to Data Backup
 • Backup Strategy/Plan
 • Identifying Critical Business Data
-• Selecting Backup Media EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 23 Certified Network Defender Copyright © by
+• Selecting Backup Media 
  RAID (Redundant Array Of Independent Disks) Technology
 • Advantages/Disadvantages of RAID systems
 • RAID Storage Architecture
@@ -916,10 +930,12 @@ Course Outline Page 23 Certified Network Defender Copyright © by
 • Selecting Appropriate RAID Levels
 • Hardware and Software RAIDs
 • RAID Usage Best Practices
+
  Storage Area Network (SAN)
 • Advantages of SAN
 • SAN Backup Best Practices
 • SAN Data Storage and Backup Management Tools
+
  Network Attached Storage (NAS)
 • Types of NAS Implementation
 o Integrated NAS System
@@ -940,9 +956,7 @@ o Gateway NAS System
 • Choosing Right Backup Solution
 • Data Backup Software : AOMEI Backupper
 o Data Backup Tools for Windows
-o Data Backup Tools for MAC OS X EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 24 Certified Network Defender Copyright © by
+o Data Backup Tools for MAC OS X 
  Conducting Recovery Drill Test
  Data Recovery
  Windows Data Recovery Tool
@@ -953,6 +967,7 @@ Course Outline Page 24 Certified Network Defender Copyright © by
  RAID Data Recovery Services
  SAN Data Recovery Software
  NAS Data Recovery Services
+
 Module 14: Network Incident Response and Management
  Incident Handling and Response
  Incident Response Team Members: Roles and Responsibilities
@@ -978,9 +993,7 @@ o Disable Virus Protection
 • Classification and Prioritization
 • Incident Prioritization
 • Notification and Planning
-• Containment EC-Council
-All Rights Reserved. Reproduction is Strictly Prohibited.
-Course Outline Page 25 Certified Network Defender Copyright © by
+• Containment 
 o Guidelines for Incident Containment
 • Forensic Investigation
 o Network Forensics Investigation
