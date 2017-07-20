@@ -125,13 +125,13 @@ Network Access Attacks
 * Pharming
 * Privilege Escalation
 * DNS Poisoning 
-* DNS Cache Poisoning
-* ARP Poisoning
+* [DNS Cache Poisoning](https://en.wikipedia.org/wiki/DNS_spoofing)
+* [ARP Poisoning](https://en.wikipedia.org/wiki/ARP_spoofing)
 * DHCP Attacks: DHCP Starvation Attacks
 * DHCP Attacks: DHCP Spoofing Attack
 * Switch Port Stealing
-* Spoofing Attacks
-* MAC Spoofing/Duplicating
+* [Spoofing Attacks](https://en.wikipedia.org/wiki/Spoofing_attack)
+* [MAC Spoofing/Duplicating](https://en.wikipedia.org/wiki/MAC_spoofing)
  
 [Denial of Service (DoS) Attacks](https://en.wikipedia.org/wiki/Denial-of-service_attack)
 
@@ -158,7 +158,7 @@ Module 03: Network Security Controls, Protocols, and Devices
 * Network Security Protocols
 * Network Security Perimeter Appliances
 * Network Security Controls
-* Access Control
+* [Access Control](https://en.wikipedia.org/wiki/Access_control)
 * Access Control Terminology
 * Access Control Principles
 * Access Control System: Administrative Access Control
@@ -180,14 +180,14 @@ User Identification, [Authentication](https://en.wikipedia.org/wiki/Authenticati
 * Types of Authentication: [Single Sign-on (SSO)](https://en.wikipedia.org/wiki/Single_sign-on)
 
  Types of Authorization Systems
-• Centralized Authorization
-• Implicit Authorization
-• Decentralized Authorization
-• Explicit Authorization
+* Centralized Authorization
+* Implicit Authorization
+* Decentralized Authorization
+* Explicit Authorization
 
  Authorization Principles
-• [Least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
-• [Separation of duties](https://en.wikipedia.org/wiki/Privilege_separation)
+* [Least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
+* [Separation of duties](https://en.wikipedia.org/wiki/Privilege_separation)
 
  Cryptography
 * Encryption
@@ -196,7 +196,7 @@ User Identification, [Authentication](https://en.wikipedia.org/wiki/Authenticati
 * Hashing: Data Integrity
 * Digital Signatures
 * Digital Certificates
-* Public Key Infrastructure (PKI)
+* [Public Key Infrastructure (PKI)](https://en.wikipedia.org/wiki/Public_key_infrastructure)
 
  Security Policy
 * [Network Security Policy](https://en.wikipedia.org/wiki/Network_security_policy)
@@ -293,13 +293,13 @@ o System specific security policy (SSSP)
 * Security Policy Training and Awareness
 
  ISO Information Security Standards
-* ISO/IEC 27001:2013: Information technology — Security Techniques — Information security Management Systems — Requirements
+* [ISO/IEC 27001:2013: Information technology — Security Techniques — Information security Management Systems — Requirements](https://en.wikipedia.org/wiki/ISO/IEC_27001:2013)
 * ISO/IEC 27033:Information technology -- Security techniques -- Network security
-* Payment Card Industry Data Security Standard (PCI-DSS)
-* Health Insurance Portability and Accountability Act (HIPAA)
-* Information Security Acts: Sarbanes Oxley Act (SOX)
-* Information Security Acts: Gramm-Leach-Bliley Act (GLBA)
-* Information Security Acts: The Digital Millennium Copyright Act (DMCA) and Federal Information Security Management Act (FISMA)
+* [Payment Card Industry Data Security Standard (PCI-DSS)](https://en.wikipedia.org/wiki/Payment_Card_Industry_Data_Security_Standard)
+* [Health Insurance Portability and Accountability Act (HIPAA)](https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act)
+* Information Security Acts: [Sarbanes Oxley Act (SOX)](https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act)
+* Information Security Acts: [Gramm-Leach-Bliley Act (GLBA)](https://en.wikipedia.org/wiki/Gramm%E2%80%93Leach%E2%80%93Bliley_Act)
+* Information Security Acts: [The Digital Millennium Copyright Act (DMCA)](https://en.wikipedia.org/wiki/Digital_Millennium_Copyright_Act) and [Federal Information Security Management Act (FISMA)](https://en.wikipedia.org/wiki/Federal_Information_Security_Management_Act_of_2002)
 
  Other Information Security Acts and Laws
 • Cyber Law in Different Countries
@@ -312,11 +312,11 @@ Module 05: Physical Security
 * Physical Security Controls
 * Administrative Controls
 * Physical Controls
-o Technical Controls
-• Physical Security Controls: Location and Architecture Considerations
-• Physical Security Controls: Fire Fighting Systems
-• Physical Security Controls: Physical Barriers
-• Physical Security Controls: Security Personnel
+* Technical Controls
+* Physical Security Controls: Location and Architecture Considerations
+* Physical Security Controls: Fire Fighting Systems
+* Physical Security Controls: Physical Barriers
+* Physical Security Controls: Security Personnel
 
  Access Control Authentication Techniques
 • Authentication Techniques: Knowledge Factors
@@ -406,7 +406,7 @@ o DATA Encryption Tools
 
  Linux Security
 * Linux Baseline Security Checker: buck-security
-* Password Management 
+* [Password Management](https://en.wikipedia.org/wiki/Password_management)
 * Disabling Unnecessary Services
 * Killing unnecessary processes
 * Linux Patch Management
@@ -437,11 +437,11 @@ o Hardening Switches-Recommendations
 o Application Security Phases
 o Application Security: Recommendations
 
- Data Security
-• What is Data Loss Prevention (DLP)
-o Best Practices to Prevent Data Loss
-o List of DLP Solution Vendors
-o Data Leak/Loss Prevention Tools
+ [Data Security](https://en.wikipedia.org/wiki/Data_security)
+* What is [Data Loss Prevention (DLP)](https://en.wikipedia.org/wiki/Data_loss_prevention_software)
+* Best Practices to Prevent Data Loss
+* List of DLP Solution Vendors
+* Data Leak/Loss Prevention Tools
 
  Virtualization Security
 • Virtualization Terminologies
@@ -711,20 +711,20 @@ Module 10: Wireless Network Defense
 • 3G Hotspot
 
  Components of Wireless Network
-• Access Point
+* [Wireless Access Point](https://en.wikipedia.org/wiki/Wireless_access_point)
 • Wireless Cards (NIC)
 • Wireless Modem
 • Wireless Bridge
 • Wireless Repeater
-• Wireless Router
-• Wireless Gateways
-• Wireless USB Adapter
-• Antenna
-o Directional Antenna
-o Parabolic Grid Antenna
-o Dipole Antenna
-o Omnidirectional Antenna
-o Yagi Antenna 
+* [Wireless Router](https://en.wikipedia.org/wiki/Wireless_router)
+* Wireless Gateways
+* Wireless USB Adapter
+* [Antenna](https://en.wikipedia.org/wiki/Antenna_(radio))
+* [Directional Antenna](https://en.wikipedia.org/wiki/Directional_antenna)
+* [Parabolic Grid Antenna](https://en.wikipedia.org/wiki/Parabolic_antenna)
+* [Dipole Antenna](https://en.wikipedia.org/wiki/Dipole_antenna)
+* [Omnidirectional Antenna](https://en.wikipedia.org/wiki/Omnidirectional_antenna)
+* [Yagi Antenna](https://en.wikipedia.org/wiki/Yagi%E2%80%93Uda_antenna) 
 o Reflector Antennas
  WEP (Wired Equivalent Privacy) Encryption
  WPA (Wi-Fi Protected Access) Encryption
@@ -738,7 +738,7 @@ o Reflector Antennas
 • War Driving
 • Client Mis-association
 • Unauthorized Association
-• HoneySpot Access Point (Evil Twin) Attack
+• [HoneySpot Access Point (Evil Twin) Attack](https://en.wikipedia.org/wiki/Evil_twin_(wireless_networks))
 • Rogue Access Point Attack
 • Misconfigured Access Point Attack
 • Ad Hoc Connection Attack
@@ -750,7 +750,7 @@ o Reflector Antennas
 • WEP Cracking
 • Man-in-the-Middle Attack
 • Fragmentation Attack
-• Jamming Signal Attack
+• [Jamming Signal](https://en.wikipedia.org/wiki/Radio_jamming) Attack
 
  Bluetooth Threats
 • Leaking Calendars and Address Books
@@ -761,6 +761,7 @@ o Reflector Antennas
 • Social Engineering
 • Malicious Code
 • Protocol Vulnerabilities
+
  Wireless Network Security
 
 • Creating Inventory of Wireless Devices 
@@ -830,7 +831,7 @@ o Context-based Signatures Analysis
 o Atomic Signatures-based Analysis
 o Composite Signatures-based Analysis
 
- Packet Sniffer: Wireshark
+ [Packet Sniffer: Wireshark](https://en.wikipedia.org/wiki/Wireshark)
 • Understanding Wireshark Components
 • Wireshark Capture and Display Filters
 • Monitoring and Analyzing FTP Traffic
@@ -874,7 +875,7 @@ Module 12: Network Risk and Vulnerability Management
  Risk Matrix
 • Risk Management Benefits
 • Key Roles and Responsibilities in Risk management
- Key Risk Indicators(KRI)
+* [Key Risk Indicators(KRI)](https://en.wikipedia.org/wiki/Key_Risk_Indicator)
  Risk Management Phase
 • Risk Identification
 o Establishing Context
@@ -888,7 +889,7 @@ o Risk Prioritization
  Enterprise Network Risk Management
 • Enterprise Risk Management Framework (ERM)
 • Goals of ERM Framework
-• NIST Risk Management Framework
+* [NIST Risk Management Framework](https://en.wikipedia.org/wiki/Risk_management_framework)
 • COSO ERM Framework
 • COBIT Framework
 • Risk Management Information Systems (RMIS)
@@ -896,7 +897,7 @@ o Risk Prioritization
 • Enterprise Network Risk Management Policy
 • Best Practices for Effective Implementation of Risk Management
 
- Vulnerability Management
+ [Vulnerability Management](https://en.wikipedia.org/wiki/Vulnerability_management)
 • Discovery
 • Asset Prioritization
 • Assessment
@@ -920,25 +921,26 @@ Module 13: Data Backup and Recovery
 • Backup Strategy/Plan
 • Identifying Critical Business Data
 • Selecting Backup Media 
- RAID (Redundant Array Of Independent Disks) Technology
+
+ [RAID (Redundant Array Of Independent Disks) Technology](https://en.wikipedia.org/wiki/RAID)
 • Advantages/Disadvantages of RAID systems
 • RAID Storage Architecture
-• RAID Level 0: Disk Striping
-• RAID Level 1: Disk Mirroring
-• RAID Level 3: Disk Striping with Parity
-• RAID Level 5: Block Interleaved Distributed Parity
-• RAID Level 10: Blocks Striped and Mirrored
-• RAID Level 50: Mirroring and Striping across Multiple RAID Levels
-• Selecting Appropriate RAID Levels
+* [RAID Level 0: Disk Striping](https://en.wikipedia.org/wiki/Standard_RAID_levels#RAID_0)
+* [RAID Level 1: Disk Mirroring](https://en.wikipedia.org/wiki/Standard_RAID_levels#RAID_1)
+* [RAID Level 3: Disk Striping with Parity](https://en.wikipedia.org/wiki/Standard_RAID_levels#RAID_3)
+* [RAID Level 5: Block Interleaved Distributed Parity](https://en.wikipedia.org/wiki/Standard_RAID_levels#RAID_5)
+* RAID Level 10: Blocks Striped and Mirrored
+* RAID Level 50: Mirroring and Striping across Multiple RAID Levels
+* Selecting Appropriate RAID Levels
 • Hardware and Software RAIDs
 • RAID Usage Best Practices
 
- Storage Area Network (SAN)
+ [Storage Area Network (SAN)](https://en.wikipedia.org/wiki/Storage_area_network)
 • Advantages of SAN
 • SAN Backup Best Practices
 • SAN Data Storage and Backup Management Tools
 
- Network Attached Storage (NAS)
+ [Network Attached Storage (NAS)](https://en.wikipedia.org/wiki/Network-attached_storage)
 • Types of NAS Implementation
 o Integrated NAS System
 o Gateway NAS System
