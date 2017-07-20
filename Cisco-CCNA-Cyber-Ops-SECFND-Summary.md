@@ -1,6 +1,6 @@
 Cisco Cybersecurity Fundamentals
 
-1.0 Network Concepts
+### 1.0 Network Concepts
 
 1.1 Describe the function of the network layers as specified by the OSI and the TCP/IP network models
 
