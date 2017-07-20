@@ -18,31 +18,31 @@ Module 01: Computer Network and Defense Fundamentals
 
  TCP/IP Networking Basics
 
-* Standard Network Models: OSI Model
+* Standard Network Models: [OSI Model](https://en.wikipedia.org/wiki/OSI_model)
 * Standard Network Models: TCP/IP Model
 * Comparing OSI and TCP/IP
  
 TCP/IP Protocol Stack
 
-* Domain Name System (DNS)
+* [Domain Name System (DNS)](https://en.wikipedia.org/wiki/Domain_Name_System)
 * DNS Packet Format
 * Transmission Control Protocol (TCP)
 * TCP Header Format
 * TCP Services
 * TCP Operation
-* Three-way handshake
+* [Three-way handshake](https://fr.wikipedia.org/wiki/Three-way_handshake)
 * User Datagram Protocol (UDP)
 * UDP Operation
 * IP Header
 * IP Header: Protocol Field
 * What is Internet Protocol v6 (IPv6)?
 * IPv6 Header
-* Internet Control Message Protocol (ICMP)
+* [Internet Control Message Protocol (ICMP)](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol)
 * Format of an ICMP Message
 * Address Resolution Protocol (ARP)
 * ARP Packet Format 
 * Ethernet
-* Fiber Distributed Data Interface (FDDI)
+* [Fiber Distributed Data Interface (FDDI)](https://en.wikipedia.org/wiki/Fiber_Distributed_Data_Interface)
 * Token Ring
  
 IP Addressing
@@ -76,14 +76,14 @@ IP Addressing
 Module 02: Network Security Threats, Vulnerabilities, and Attacks
 
  Essential Terminologies
-• Threats
-• Vulnerabilities
+• [Threats](https://en.wikipedia.org/wiki/Threat_(computer))
+• [Vulnerabilities](https://en.wikipedia.org/wiki/Vulnerability_(computing))
 • Attacks
  
 Network Security Concerns
 • Why Network Security Concern Arises?
 • Fundamental Network Security Threats
-• Types of Network Security Threats EC-Council
+• Types of Network Security Threats 
 • Where they arises from?
 • How does network security breach affects business continuity?
  
@@ -98,28 +98,28 @@ Network Reconnaissance Attacks
 
 * Reconnaissance Attacks
 * Reconnaissance Attacks: ICMP Scanning
-* Reconnaissance Attacks: Ping Sweep
+* Reconnaissance Attacks: [Ping Sweep](https://en.wikipedia.org/wiki/Ping_sweep)
 * Reconnaissance Attacks: DNS Footprinting
 * Reconnaissance Attacks: Network Range Discovery
 * Reconnaissance Attacks: Network Topology Identification
 * Reconnaissance Attacks: Network Information Extraction using Nmap Scan
-* Reconnaissance Attacks: Port Scanning
-* Reconnaissance Attacks : Network Sniffing
+* Reconnaissance Attacks: [Port Scanning](https://en.wikipedia.org/wiki/Port_scanner)
+* Reconnaissance Attacks : [Network Sniffing](https://en.wikipedia.org/wiki/Packet_analyzer)
 * How an Attacker Hacks the Network Using Sniffers
-* Reconnaissance Attacks : Social Engineering Attacks
+* Reconnaissance Attacks : [Social Engineering Attacks](https://en.wikipedia.org/wiki/Social_engineering_(security))
  
 Network Access Attacks
 
 * Password Attacks
 * Password Attack Techniques
-* Dictionary Attack
+* [Dictionary Attack](https://en.wikipedia.org/wiki/Dictionary_attack)
 * [Brute Forcing Attacks](https://en.wikipedia.org/wiki/Brute-force_attack)
 * Hybrid Attack
 * [Birthday Attack](https://en.wikipedia.org/wiki/Birthday_attack)
 * [Rainbow Table](https://en.wikipedia.org/wiki/Rainbow_table) Attack
 * [Man-in-the-Middle Attack](https://en.wikipedia.org/wiki/Meet-in-the-middle_attack)
 * Replay Attack
-* Smurf Attack
+* [Smurf Attack](https://en.wikipedia.org/wiki/Smurf_attack)
 * Spam and Spim
 * Xmas Attack
 * Pharming
@@ -133,18 +133,18 @@ Network Access Attacks
 * Spoofing Attacks
 * MAC Spoofing/Duplicating
  
-Denial of Service (DoS) Attacks
+[Denial of Service (DoS) Attacks](https://en.wikipedia.org/wiki/Denial-of-service_attack)
 
 Distributed Denial-of-Service Attack (DDoS)
 
 Malware Attacks
-* Malware
-* Types of Malware: Trojan
+* [Malware](https://en.wikipedia.org/wiki/Malware)
+* Types of Malware: [Trojan](https://en.wikipedia.org/wiki/Trojan_horse_(computing))
 * Types of Malware: Virus and Armored Virus
 * Malware Attacks
 * Adware
-* Spyware
-* Rootkits
+* [Spyware](https://en.wikipedia.org/wiki/Spyware)
+* [Rootkits](https://en.wikipedia.org/wiki/Rootkit)
 * Backdoors
 * Logic Bomb
 * [Botnets](https://en.wikipedia.org/wiki/Botnet)
@@ -165,9 +165,9 @@ Module 03: Network Security Controls, Protocols, and Devices
 * Access Control System: Physical Access Controls
 * Access Control System: Technical Access Controls
 * Types of Access Control
-* Discretionary Access Control (DAC) 
-* Mandatory Access Control (MAC)
-* Role-based Access
+* [Discretionary Access Control (DAC) ](https://en.wikipedia.org/wiki/Discretionary_access_control)
+* [Mandatory Access Control (MAC)](https://en.wikipedia.org/wiki/Mandatory_access_control)
+* [Role-based Access](https://en.wikipedia.org/wiki/Role-based_access_control)
 * Network Access Control (NAC)
 * NAC Solutions
  
@@ -176,7 +176,7 @@ User Identification, [Authentication](https://en.wikipedia.org/wiki/Authenticati
 * Types of Authentication :Password Authentication
 * Types of Authentication: [Two-factor Authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
 * Types of Authentication : [Biometrics](https://en.wikipedia.org/wiki/Biometrics)
-* Types of Authentication : Smart Card Authentication
+* Types of Authentication : [Smart Card](https://en.wikipedia.org/wiki/Smart_card) Authentication
 * Types of Authentication: [Single Sign-on (SSO)](https://en.wikipedia.org/wiki/Single_sign-on)
 
  Types of Authorization Systems
@@ -186,8 +186,8 @@ User Identification, [Authentication](https://en.wikipedia.org/wiki/Authenticati
 • Explicit Authorization
 
  Authorization Principles
-• Least privilege
-• Separation of duties
+• [Least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
+• [Separation of duties](https://en.wikipedia.org/wiki/Privilege_separation)
 
  Cryptography
 * Encryption
@@ -199,20 +199,20 @@ User Identification, [Authentication](https://en.wikipedia.org/wiki/Authenticati
 * Public Key Infrastructure (PKI)
 
  Security Policy
-• Network Security Policy
-• Key Consideration for Network Security Policy
-• Types of Network Security Policies
+* [Network Security Policy](https://en.wikipedia.org/wiki/Network_security_policy)
+* Key Consideration for Network Security Policy
+* Types of Network Security Policies
 
  Network Security Devices
-* Firewalls
+* [Firewalls](https://en.wikipedia.org/wiki/Firewall_(computing))
 * DMZ
-* Virtual Private Network (VPN)
+* [Virtual Private Network (VPN)](https://en.wikipedia.org/wiki/Virtual_private_network)
 * Proxy Server
 * Advantages Of using Proxy Servers 
 * Proxy Tools
 * Honeypot
 * Advantages of using Honeypots
-* Honeypot Tools
+* [Honeypot Tools](https://en.wikipedia.org/wiki/Honeypot_(computing))
 * Intrusion Detection System (IDS)
 * Intrusion Prevention System (IPS)
 * IDS/IPS Solutions
@@ -226,21 +226,21 @@ User Identification, [Authentication](https://en.wikipedia.org/wiki/Authenticati
 * Integrated Network Security Hardware
 
  Network Security Protocols
-o Transport Layer
-o Network Layer
-o Application Layer
-o Data Link Layer
-• RADIUS
-• TACACS+
-• Kerbros
-• Pretty Good Service (PGP) Protocol
-• S/MIME Protocol
-o How it Works
-o Difference between PGP and S/MIME
-• Secure HTTP
-• Hyper Text Transfer Protocol Secure (HTTPS)
-• Transport Layer Security (TLS)
-• Internet Protocol Security (IPsec)
+* Transport Layer
+* Network Layer
+* Application Layer
+* Data Link Layer
+* [RADIUS](https://en.wikipedia.org/wiki/RADIUS)
+* [TACACS+](https://en.wikipedia.org/wiki/TACACS)
+* [Kerbros](https://en.wikipedia.org/wiki/Kerberos_(protocol))
+* Pretty Good Service (PGP) Protocol
+* S/MIME Protocol
+* How it Works
+* Difference between PGP and S/MIME
+* Secure HTTP
+* Hyper Text Transfer Protocol Secure (HTTPS)
+* Transport Layer Security (TLS)
+* [Internet Protocol Security (IPsec)](https://en.wikipedia.org/wiki/IPsec)
 
 Module 04: Network Security Policy Design and Implementation
  What is Security Policy?
