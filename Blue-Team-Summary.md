@@ -900,7 +900,7 @@ o Risk Prioritization
  [Vulnerability Management](https://en.wikipedia.org/wiki/Vulnerability_management)
 • Discovery
 • Asset Prioritization
-• Assessment
+• [Assessment](https://en.wikipedia.org/wiki/Vulnerability_assessment)
 o Advantages of Vulnerability Assessment
 o Requirements for Effective Network Vulnerability Assessment
 o Types of Vulnerability Assessment
@@ -917,7 +917,7 @@ o Remediation Plan
 • Verification
 
 Module 13: Data Backup and Recovery
- Introduction to Data Backup
+ Introduction to Data [Backup](https://en.wikipedia.org/wiki/Backup)
 • Backup Strategy/Plan
 • Identifying Critical Business Data
 • Selecting Backup Media 
