@@ -393,7 +393,7 @@ o Spam Filtering Software
 o Log Review Recommendations
 o Event IDs in Windows Event log
 • Configuring Host-based IDS/IPS
-o Host based IDS: OSSEC
+o Host based IDS: [OSSEC](https://ossec.github.io/)
 o AlienVault Unified Security Management (USM)
 o Tripwire
 o Additional Host Based IDSes
@@ -405,37 +405,40 @@ o Data encryption Recommendations
 o DATA Encryption Tools
 
  Linux Security
-* Linux Baseline Security Checker: buck-security
+* Linux Baseline Security Checker: [buck-security](https://github.com/davewood/buck-security)
 * [Password Management](https://en.wikipedia.org/wiki/Password_management)
 * Disabling Unnecessary Services
 * Killing unnecessary processes
 * Linux Patch Management
 * Understanding and checking Linux File Permissions
-* Changing File Permissions
+* Changing [File Permissions](https://en.wikipedia.org/wiki/File_system_permissions)
 * Common File Permission Settings
 * Check and Verify Permissions for Sensitive Files and Directories
-* Host-based Firewall Protection with iptables
+* Host-based Firewall Protection with [iptables](https://en.wikipedia.org/wiki/Iptables)
 * Linux Log review and Audit
 * Common Linux log files
 * System Log Viewer
 * Log Events to Look for
 
  Securing Network Servers
-• Before Hardening Servers
-• Hardening Web Server
-• Hardening Email Server: Recommendations
-• Hardening FTP Servers: Recommendations
- Hardening Routers and Switches
-• Hardening Routers: Recommendations
-• Hardening Switches
-o Hardening Switches-Recommendations
-• Logs Review and Audit: Syslog
-• GFI EventsManager: Syslog Server
+
+* Before Hardening Servers
+* Hardening Web Server
+* Hardening Email Server: Recommendations
+* Hardening FTP Servers: Recommendations
+ 
+Hardening Routers and Switches
+
+* Hardening Routers: Recommendations
+* Hardening Switches
+* Hardening Switches-Recommendations
+* Logs Review and Audit: Syslog
+* [GFI EventsManager: Syslog Server](https://www.gfi.com/products-and-solutions/network-security-solutions/gfi-eventsmanager)
 
  Application/software Security
-• Application Security
-o Application Security Phases
-o Application Security: Recommendations
+* [Application Security](https://en.wikipedia.org/wiki/Application_security)
+* Application Security Phases
+* Application Security: Recommendations
 
  [Data Security](https://en.wikipedia.org/wiki/Data_security)
 * What is [Data Loss Prevention (DLP)](https://en.wikipedia.org/wiki/Data_loss_prevention_software)
@@ -444,22 +447,22 @@ o Application Security: Recommendations
 * Data Leak/Loss Prevention Tools
 
  Virtualization Security
-• Virtualization Terminologies
-• Introduction to Virtualization
-• Characteristics of Virtualization
-• Benefits of Virtualization 
-• Virtualization Vendors
-• Virtualization Security
-o Virtualization Security Concern
-• Securing Hypervisor
-• Securing Virtual machines
-o Implementing Software Firewall
-o Deploying Anti-virus Software
-o Encrypting the Virtual Machines
-• Secure Virtual Network Management
-o Methods to Secure Virtual Environment
-o Virtualization Security Best Practices for Network Defenders
-o Best Practices for Virtual Environment Security
+* Virtualization Terminologies
+* Introduction to [Virtualization](https://en.wikipedia.org/wiki/Virtualization)
+* Characteristics of Virtualization
+* Benefits of Virtualization 
+* Virtualization Vendors
+* Virtualization Security
+* Virtualization Security Concern
+* Securing [Hypervisor](https://en.wikipedia.org/wiki/Hypervisor)
+* Securing Virtual machines
+* Implementing Software Firewall
+* Deploying Anti-virus Software
+* Encrypting the Virtual Machines
+* Secure Virtual Network Management
+* Methods to Secure Virtual Environment
+* Virtualization Security Best Practices for Network Defenders
+* Best Practices for Virtual Environment Security
 
 Module 07: Secure Firewall Configuration and Management
  Firewalls and Concerns
@@ -480,7 +483,7 @@ o Multilayer Inspection Firewall
 • Network Address Translation
 • Virtual Private Network
  Firewall Topologies
-• Bastion host
+* [Bastion host](https://en.wikipedia.org/wiki/Bastion_host)
 • Screened subnet
 • Multi-homed firewall
 • Choosing Right Firewall Topology
@@ -735,11 +738,11 @@ o Reflector Antennas
 • Shared Key Authentication
  Wi-Fi Authentication Process Using a Centralized Authentication Server
  Wireless Network Threats
-• War Driving
+• [War Driving](https://en.wikipedia.org/wiki/Wardriving)
 • Client Mis-association
 • Unauthorized Association
 • [HoneySpot Access Point (Evil Twin) Attack](https://en.wikipedia.org/wiki/Evil_twin_(wireless_networks))
-• Rogue Access Point Attack
+• [Rogue Access Point Attack](https://en.wikipedia.org/wiki/Rogue_access_point)
 • Misconfigured Access Point Attack
 • Ad Hoc Connection Attack
 • AP MAC Spoofing
@@ -748,7 +751,7 @@ o Reflector Antennas
 • RADIUS Replay
 • ARP Poisoning Attack
 • WEP Cracking
-• Man-in-the-Middle Attack
+• [Man-in-the-Middle Attack](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
 • Fragmentation Attack
 • [Jamming Signal](https://en.wikipedia.org/wiki/Radio_jamming) Attack
 
@@ -762,7 +765,7 @@ o Reflector Antennas
 • Malicious Code
 • Protocol Vulnerabilities
 
- Wireless Network Security
+ [Wireless Network Security](https://en.wikipedia.org/wiki/Wireless_security)
 
 • Creating Inventory of Wireless Devices 
 • Placement of Wireless AP
@@ -791,7 +794,7 @@ o SNMP Polling
 
  WPA Security Assessment Tool
 • Elcomsoft Wireless Security Auditor
-• Cain & Abel
+* [Cain & Abel](http://www.oxid.it/cain.html)
  Wi-Fi Vulnerability Scanning Tools
  Deploying Wireless IDS (WIDS) and Wireless IPS (WIPS)
 • Typical Wireless IDS/IPS Deployment
@@ -812,7 +815,7 @@ o Non-Router based
 o SNMP Monitoring
 o Netflow Monitoring
 • Non-Router Based Monitoring Techniques
-o Packet Sniffers
+o [Packet Sniffers](https://en.wikipedia.org/wiki/Packet_analyzer)
 o Network Monitors
  Network Monitoring: Positioning your Machine at Appropriate Location
 • Connecting Your Machine to Managed Switch
@@ -839,11 +842,11 @@ o Composite Signatures-based Analysis
 • Monitoring and Analyzing HTTP Traffic
 
  Detecting OS Fingerprinting Attempts
-• Detecting Passive OS Fingerprinting Attempts
-• Detecting Active OS Fingerprinting Attempts
-o Detecting ICMP Based OS Fingerprinting
-o Detecting TCP Based OS Fingerprinting
-• Examine Nmap Process for OS Fingerprinting
+* Detecting Passive OS Fingerprinting Attempts
+* Detecting Active OS Fingerprinting Attempts
+* Detecting ICMP Based OS Fingerprinting
+* Detecting [TCP Based OS Fingerprinting](https://en.wikipedia.org/wiki/TCP/IP_stack_fingerprinting)
+* Examine Nmap Process for OS Fingerprinting
  Detecting PING Sweep Attempt 
  Detecting ARP Sweep/ ARP Scan Attempt
  Detecting TCP Scan Attempt
@@ -860,19 +863,19 @@ o Detecting TCP Based OS Fingerprinting
  Detecting the ARP Poisoning Attempt
  Additional Packet Sniffing Tools
  Network Monitoring and Analysis
-• PRTG Network Monitor
+* [PRTG Network Monitor](https://www.paessler.com/prtg)
  Bandwidth Monitoring
 • Bandwidth Monitoring - Best Practices
 • Bandwidth Monitoring Tools
 
 Module 12: Network Risk and Vulnerability Management
- What is Risk?
+ What is [Risk](https://en.wikipedia.org/wiki/IT_risk)?
  Risk Levels
 • Extreme/High
 • Medium
 • Low
 
- Risk Matrix
+ [Risk Matrix](https://en.wikipedia.org/wiki/Risk_matrix)
 • Risk Management Benefits
 • Key Roles and Responsibilities in Risk management
 * [Key Risk Indicators(KRI)](https://en.wikipedia.org/wiki/Key_Risk_Indicator)
@@ -881,18 +884,18 @@ Module 12: Network Risk and Vulnerability Management
 o Establishing Context
 o Quantifying Risks
 • Risk Assessment
-o Risk Analysis
+* [Risk Analysis](https://en.wikipedia.org/wiki/Risk_analysis)
 o Risk Prioritization
 • Risk Treatment 
 • Risk Treatment Steps
 • Risk Tracking & Review
  Enterprise Network Risk Management
-• Enterprise Risk Management Framework (ERM)
+• [Enterprise Risk Management Framework (ERM)](https://en.wikipedia.org/wiki/Enterprise_risk_management)
 • Goals of ERM Framework
 * [NIST Risk Management Framework](https://en.wikipedia.org/wiki/Risk_management_framework)
 • COSO ERM Framework
-• COBIT Framework
-• Risk Management Information Systems (RMIS)
+• [COBIT Framework](https://en.wikipedia.org/wiki/COBIT)
+• [Risk Management Information Systems (RMIS)](https://en.wikipedia.org/wiki/Risk_management_information_systems)
 • Tools for RMIS
 • Enterprise Network Risk Management Policy
 • Best Practices for Effective Implementation of Risk Management
@@ -936,9 +939,9 @@ Module 13: Data Backup and Recovery
 • RAID Usage Best Practices
 
  [Storage Area Network (SAN)](https://en.wikipedia.org/wiki/Storage_area_network)
-• Advantages of SAN
-• SAN Backup Best Practices
-• SAN Data Storage and Backup Management Tools
+* Advantages of SAN
+* SAN Backup Best Practices
+* SAN Data Storage and Backup Management Tools
 
  [Network Attached Storage (NAS)](https://en.wikipedia.org/wiki/Network-attached_storage)
 • Types of NAS Implementation
@@ -979,7 +982,7 @@ Module 14: Network Incident Response and Management
 • Network Administrators as First Responder
 • What Should You Know?
 • First Response Steps by Network Administrators
-o Avoid Fear, Uncertainty and Doubt (FUD)
+o Avoid [Fear, Uncertainty and Doubt (FUD)](https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt)
 o Make an Initial Incident Assessment
 o Determining Severity Levels
 o Communicate the Incident
