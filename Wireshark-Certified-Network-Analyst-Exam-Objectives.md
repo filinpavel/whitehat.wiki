@@ -19,7 +19,7 @@ The key icon  :key: marks key topics to study in preparation for the Exam.
 -  Understand General Network Traffic Flows
 -  Review a Checklist of Analysis Tasks
 
-### Section 2: Introduction to Wireshark
+### Section 2[:](https://www.wireshark.org/docs/wsug_html/#ChapterIntroduction) Introduction to Wireshark
 -  Describe Wireshark's Purpose
 -  Know How to Obtain the Latest Version of Wireshark
 -  Compare Wireshark Release and Development Versions
@@ -36,7 +36,7 @@ The key icon  :key: marks key topics to study in preparation for the Exam.
 -  Access Options through Right-Click Functionality :key:
 -  Define the Functions of the Menus and Toolbars
 
-### Section 3: Capture Traffic
+### Section [3](https://www.wireshark.org/docs/wsug_html/#ChapterCapture): Capture Traffic
 -  Know Where to Tap Into the Network :key:
 -  Know When to Run Wireshark Locally
 -  Capture Traffic on Switched Networks
@@ -138,7 +138,7 @@ The key icon  :key: marks key topics to study in preparation for the Exam.
 -  Follow and Reassemble SSL Conversations :key:
 -  Identify Common File Types
 
-### Section 11: Customize Wireshark Profiles
+### Section 11[:](https://www.wireshark.org/docs/wsug_html/#ChapterCustomize) Customize Wireshark Profiles
 -  Customize Wireshark with Profiles :key:
 -  Create a New Profile
 -  Share Profiles
