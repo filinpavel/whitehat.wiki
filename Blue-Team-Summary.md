@@ -1,9 +1,14 @@
-Module 01: Computer Network and Defense Fundamentals
+Computer Network Fundamentals
 
  Network Fundamentals
 
 * [Computer Network](https://en.wikipedia.org/wiki/Computer_network)
+  * [Telecommunication](https://en.wikipedia.org/wiki/Telecommunication)
 * Types of Network
+  * [LAN](https://en.wikipedia.org/wiki/Local_area_network)
+  * [WAN](https://en.wikipedia.org/wiki/Wide_area_network)
+  * [MAN](https://en.wikipedia.org/wiki/Metropolitan_area_network)
+  * [PAN](https://en.wikipedia.org/wiki/Personal_area_network)
 * Major [Network Topologies](https://en.wikipedia.org/wiki/Network_topology)
 
  Network Components
@@ -24,7 +29,7 @@ Module 01: Computer Network and Defense Fundamentals
  
 TCP/IP Protocol Stack
 
-* [Domain Name System (DNS)](https://en.wikipedia.org/wiki/Domain_Name_System)
+* [Domain Name System (DNS)](https://en.wikipedia.org/wiki/Domain_Name_System), [DNS RFC](https://en.wikipedia.org/wiki/Domain_Name_System#RFC_documents)
 * DNS Packet Format
 * Transmission Control Protocol (TCP)
 * TCP Header Format
@@ -42,38 +47,83 @@ TCP/IP Protocol Stack
 * [Address Resolution Protocol (ARP)](https://en.wikipedia.org/wiki/Address_Resolution_Protocol)
 * [ARP Packet Format](https://en.wikipedia.org/wiki/Address_Resolution_Protocol#Packet_structure)
 * [Ethernet](https://en.wikipedia.org/wiki/Ethernet)
+  * [Carrier sense multiple access with collision detection (CSMA/CD)](https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection)
+  * [DTE](https://en.wikipedia.org/wiki/Data_terminal_equipment)
+  * [DCE](https://en.wikipedia.org/wiki/Data_circuit-terminating_equipment)
 * [Fiber Distributed Data Interface (FDDI)](https://en.wikipedia.org/wiki/Fiber_Distributed_Data_Interface)
 * [Token Ring](https://en.wikipedia.org/wiki/Token_ring)
  
-IP Addressing
+[IP Addressing](https://en.wikipedia.org/wiki/IP_address)
 
-* Classful IP Addressing
+* [Classful](https://en.wikipedia.org/wiki/Classful_network) IP Addressing
 * Address Classes
-* Reserved IP Address
-* Subnet Masking
-* Subnetting
+* [Reserved IP Address](https://en.wikipedia.org/wiki/Reserved_IP_addresses)
+* [Subnet Masking](https://en.wikipedia.org/wiki/IP_address#IP_subnetworks)
+* [Subnetting](https://en.wikipedia.org/wiki/Subnetwork)
 * Supernetting
-* IPv6 Addressing
+* [IPv6 Addressing](https://en.wikipedia.org/wiki/IPv6_address)
 * Difference between IPv4 and IPv6
 * IPv4 compatible IPv6 Address
 
- Computer Network Defense (CND)
+ Computer Network Defense 
 
-* Computer Fundamental Attributes
-* What CND is NOT
-* CND Layers
-* CND Layer 1: Technologies
-* CND Layer 2: Operations
-* CND Layer 3: People
+* Fundamental Attributes
+  * [Integrity](https://en.wikipedia.org/wiki/Data_integrity)
+  * [Confidentiality]
+  * [Avalability]
+  * [Non-repudiation](https://en.wikipedia.org/wiki/Non-repudiation)
+  * [Authentication](https://en.wikipedia.org/wiki/Authentication)
+* Network Defense Technologies:
+  * []()
+  * []()
+  * []()
+  * []()
+  * []()
+  * []()
+  * []()
+  * []()
+  * []()
+  
+* Network Defense Operations:
+  * Creating and enforcing [security policies](https://en.wikipedia.org/wiki/Security_policy)
+  * Creating and enforcing standart network security procedures
+  * [Planning](https://en.wikipedia.org/wiki/Business_continuity_planning) [business continuity](https://en.wikipedia.org/wiki/Business_continuity)
+  * [Configuration control management]()
+  * [Creating and implementing incident response processes](https://en.wikipedia.org/wiki/Incident_management)
+    * [Incident management (ITSM)](https://en.wikipedia.org/wiki/Incident_management_(ITSM))
+  * [Planning disaster recovery](https://en.wikipedia.org/wiki/Disaster_recovery_plan)
+  * []()
+  * []()
+  * []()
+  
+
+* Network Defense Staff:
 * [Blue Teaming](https://en.wikipedia.org/wiki/Blue_team_(computer_security))
-* Network Defense-In-Depth
+  * [Red team](https://en.wikipedia.org/wiki/Red_team)
+* [Network Defense-In-Depth](https://en.wikipedia.org/wiki/Defense_in_depth_(computing))
 * Typical Secure Network Design
- CND Triad
- CND Process
- CND Actions
- CND Approaches
 
-Module 02: Network Security Threats, Vulnerabilities, and Attacks
+* Network Defense Process:
+  * Protection
+  * Monitoring
+  * Detection
+  * Analysing
+  * Responding 
+
+ * Network Defense Approaches:
+  
+  * Preventive Approaches:
+    * [Access Control](https://en.wikipedia.org/wiki/Access_control)
+    * []()
+    * []()
+    * []()
+    * []()
+    * []()
+  
+  * Reactive Approaches:
+  * Retrospective Approaches:
+
+ Network Security Threats, Vulnerabilities, and Attacks
 
  Essential Terminologies
 • [Threats](https://en.wikipedia.org/wiki/Threat_(computer))
