@@ -748,20 +748,28 @@ o Testing VPN File Transfer
 • Best Security Practices for VPN Configuration
 o Recommendations for VPN Connection
 
-Module 10: Wireless Network Defense
- Wireless Terminologies
+## Wireless Network Defense
+Wireless Terminologies
+  * OFDM
+  * MIMO-OFDM
+  * DSSS
+  * FHSS
+  * SSID
+  * TKIP
+  * LEAP  
+  * EAP
  Wireless Networks
-• Advantages of Wireless Networks
-• Disadvantages of Wireless Networks
+ Advantages of Wireless Networks
+ Disadvantages of Wireless Networks
  Wireless Standard
  Wireless Topologies
-• Ad-hoc Standalone Network Architecture (IBSS - Independent Basic Service Set)
-• Infrastructure Network Topology (Centrally Coordinated Architecture/ BSS - Basic Service Set)
+ Ad-hoc Standalone Network Architecture (IBSS - Independent Basic Service Set)
+ Infrastructure Network Topology (Centrally Coordinated Architecture/ BSS - Basic Service Set)
  Typical Use of Wireless Networks
-• Extension to a Wired Network
-• Multiple Access Points
-• LAN-to-LAN Wireless Network
-• 3G Hotspot
+ Extension to a Wired Network
+ Multiple Access Points
+ LAN-to-LAN Wireless Network
+ 3G Hotspot
 
  Components of Wireless Network
 * [Wireless Access Point](https://en.wikipedia.org/wiki/Wireless_access_point)
